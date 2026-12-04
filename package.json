@@ -1,0 +1,16 @@
+{
+  "name": "sorted-merge-typescript",
+  "version": "1.0.0",
+  "description": "Merge two ascending arrays and one descending array into one ascending array without using sort",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
